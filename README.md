@@ -23,8 +23,12 @@ this will open a graphical window displaying the output of the webcam frames pro
 Initial setup:
 
 ```bash
-$ sudo apt install libopencv-dev
+$ sudo apt install cmake libopencv-dev
 $ git clone https://github.com/orbbec/OrbbecSDK.git
+$ cd OrbbecSDK/misc/scripts
+$ sudo chmod +x ./install_udev_rules.sh
+$ sudo ./install_udev_rules.sh
+$ sudo udevadm control --reload && sudo udevadm trigger
 $ sudo usermod -aG video $USER
 $ python3 3d_collection.py
 ```

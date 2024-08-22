@@ -17,3 +17,14 @@ $ python object_detection.py
 ```
 
 this will open a graphical window displaying the output of the webcam frames processed in real-time
+
+## 3D data collection on a raspberry pi 4
+
+Initial setup:
+
+```bash
+$ sudo apt install libopencv-dev
+$ git clone https://github.com/orbbec/OrbbecSDK.git
+$ sudo usermod -aG video $USER
+$ python3 3d_collection.py
+```

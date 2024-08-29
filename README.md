@@ -17,7 +17,17 @@ $ python object_detection.py
 ```
 
 this will open a graphical window displaying the output of the webcam frames processed in real-time
+## 2D data collection on a raspberry pi 4
 
+Initial setup:
+
+```bash
+$ 
+```
+To collect data:
+```bash
+  $ python3 data_collection.py
+```
 ## 3D data collection on a raspberry pi 4
 
 Initial setup:
